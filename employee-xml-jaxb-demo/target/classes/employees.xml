@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<employees>
+    <employee>
+        <id>1</id>
+        <firstName>Varun</firstName>
+        <lastName>Krishnan</lastName>
+        <email>varun.krishnan@example.com</email>
+        <salary>60000</salary>
+        <department>Operations Analyst</department>
+    </employee>
+    <employee>
+        <id>2</id>
+        <firstName>Isaac</firstName>
+        <lastName>Rodriguez</lastName>
+        <email>isaac.rodriguez@example.com</email>
+        <salary>70000</salary>
+        <department>Finance</department>
+    </employee>
+    <employee>
+        <id>3</id>
+        <firstName>Karthik</firstName>
+        <lastName>Nandakumar</lastName>
+        <email>karthik.nandakumar@example.com</email>
+        <salary>65000</salary>
+        <department>HR Manager</department>
+    </employee>
+    <employee>
+        <id>4</id>
+        <firstName>Anu</firstName>
+        <lastName>Rebecca</lastName>
+        <email>anu.rebecca@example.com</email>
+        <salary>70000</salary>
+        <department>Legal</department>
+    </employee>
+</employees>
